@@ -1,0 +1,20 @@
+"""
+GRUPO B - Ejercicio 1
+
+Instrucciones:
+  a) Identifique el error, en qué línea ocurre y qué tipo de excepción genera.
+  b) Indique si el paradigma es Imperativo o Declarativo y justifique su respuesta.
+"""
+
+estudiantes = ["Ana", "Luis", "María", "Carlos"]
+aprobados = []
+
+for i in range(len(estudiantes)):
+    aprobados.append(estudiantes[i])
+
+print(aprobados)
+
+"El error está en la línea aprobados.append(estudiantes[i]) porque el ciclo intenta acceder al índice 4, pero la lista solo tiene índices del 0 al 3. lo que muestra  Python es IndexError: list index out of range."
+"El programa es imperativo porque le dice a la computadora paso a paso qué hacer, usando un ciclo y agregando elementos a la lista."
+"for i in range(len(estudiantes)):Con eso ya no intenta acceder a un índice que no existe, y el código funciona perfectamente."
+"Todo lo demás (listas, append, print) estaba bien"
